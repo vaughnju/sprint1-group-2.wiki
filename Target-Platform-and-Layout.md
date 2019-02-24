@@ -1,0 +1,1 @@
+We will be working on a 16:9 desktop screen through a web interface using mouse controls to place ships, fire, start game, and confirm all alerts. We are also assuming the player understands the basic concept of the game.
