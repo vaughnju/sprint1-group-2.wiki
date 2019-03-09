@@ -6,7 +6,7 @@ State Diagram
 ![State Diagram](https://lh3.googleusercontent.com/GcUr9f9kLTa3XBgWFB024LWNPjeAXWQUiYkWdyHeZcgUSfgSeX6h66NpExQrSGwcnb-ll5cv=w287-h437-no)
 
 Race
-![State Diagram](https://github.com/vaughnju/sprint1-group-2/tree/master/images/20190308_233933.jpg)
+![State Diagram](https://raw.githubusercontent.com/vaughnju/sprint1-group-2/master/images/20190308_233933.jpg)
 
 Hunter
 ![State Diagram](https://github.com/vaughnju/sprint1-group-2/tree/master/images/20190308_233127.jpg)
